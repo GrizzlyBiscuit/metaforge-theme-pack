@@ -1,0 +1,21 @@
+{
+  "name": "Rockford Park",
+  "type": "theme",
+  "tokens": {
+    "colors": {
+      "bg": "#071a12",
+      "panel": "#0d241a",
+      "panel2": "#143526",
+      "ink": "#e8fff2",
+      "muted": "#9dc7ae",
+      "line": "#24513a",
+      "accent": "#46e08a",
+      "on-accent": "#04100a",
+      "green": "#7cffb2",
+      "rose": "#ff6b6b"
+    },
+    "radius": "16px",
+    "font": "Georgia, \"Times New Roman\", serif",
+    "accent": "#46e08a"
+  }
+}
